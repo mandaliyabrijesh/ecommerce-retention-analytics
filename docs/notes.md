@@ -25,3 +25,7 @@
   customers. Always use customer_unique_id for customers, retention and RFM.
 → Early hint for the main finding: almost everyone orders only once, so repeat
   purchase is very low. To be measured properly on Day 11.
+
+  ## Data quality
+- 169 delivered orders (~0.2%) where payments differ from items + freight by more than 5 BRL
+  (likely vouchers or instalment interest) → test kept as a warning, mentioned in the memo
